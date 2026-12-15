@@ -30,6 +30,7 @@ Most production and client repositories are private. This overview describes cap
 - [**Multi-Tenant Access Control Demo**](https://github.com/GuadronDev/portfolio-samples/tree/main/tenant-isolation-demo) — independent Node.js example demonstrating tenant-scoped access, role-based authorization and nine automated tests.
 - [**Agent Capability Routing & Approval Demo**](https://github.com/GuadronDev/portfolio-samples/tree/main/agent-routing-demo) — independent Python control-flow example with capability checks, exact-step approvals, bounded execution and eleven automated tests.
 - [**Intelligent CRM Dashboard**](https://github.com/GuadronDev/portfolio-samples/tree/main/crm-dashboard-demo) — interactive browser-based demo with synthetic leads, search, stage management and live metrics, built with HTML, CSS and JavaScript.
+- [**Programmatic Video Engine**](https://github.com/GuadronDev/portfolio-samples/tree/main/programmatic-video-demo) — independent Python, Pillow and FFmpeg motion graphics renderer driven by a JSON scene manifest, with eight automated tests.
 
 All examples use fictional data and exclude production code and client information.
 
