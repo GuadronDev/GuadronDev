@@ -23,9 +23,12 @@ I lead product definition and implementation with AI-assisted development workfl
 
 Most production and client repositories are private. This overview describes capabilities at a high level without publishing proprietary code, client data or internal infrastructure.
 
-### Public engineering sample
+### Public engineering samples
 
-[**Real Estate Lead Matching & Review**](https://github.com/GuadronDev/portfolio-samples) — a standalone Python example using fictional inventory, deterministic matching rules and automated tests. Designed to illustrate human-reviewed decision support without exposing production systems or real customer data.
+- [**Real Estate Lead Matching & Review**](https://github.com/GuadronDev/portfolio-samples) — deterministic matching and human-reviewed decision support using fictional inventory.
+- [**Editorial Delivery Quality Gate**](https://github.com/GuadronDev/portfolio-samples/tree/main/editorial-quality-gate) — independent Python example of delivery validation, review controls and automated tests.
+
+Both examples use fictional data and exclude production code and client information.
 
 ## 🛠 Technical stack
 
@@ -71,4 +74,4 @@ Diseño sistemas que integran sitios web, aplicaciones administrativas, automati
 
 ---
 
-[GitHub @GuadronDev](https://github.com/GuadronDev) · [Public engineering sample](https://github.com/GuadronDev/portfolio-samples)
+[GitHub @GuadronDev](https://github.com/GuadronDev) · [Public engineering samples](https://github.com/GuadronDev/portfolio-samples)
