@@ -28,6 +28,7 @@ Most production and client repositories are private. This overview describes cap
 - [**Real Estate Lead Matching & Review**](https://github.com/GuadronDev/portfolio-samples) — deterministic matching and human-reviewed decision support using fictional inventory.
 - [**Editorial Delivery Quality Gate**](https://github.com/GuadronDev/portfolio-samples/tree/main/editorial-quality-gate) — independent Python example of delivery validation, review controls and automated tests.
 - [**Multi-Tenant Access Control Demo**](https://github.com/GuadronDev/portfolio-samples/tree/main/tenant-isolation-demo) — independent Node.js example demonstrating tenant-scoped access, role-based authorization and nine automated tests.
+- [**Agent Capability Routing & Approval Demo**](https://github.com/GuadronDev/portfolio-samples/tree/main/agent-routing-demo) — independent Python control-flow example with capability checks, exact-step approvals, bounded execution and eleven automated tests.
 
 All examples use fictional data and exclude production code and client information.
 
