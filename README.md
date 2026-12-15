@@ -31,6 +31,7 @@ Most production and client repositories are private. This overview describes cap
 - [**Agent Capability Routing & Approval Demo**](https://github.com/GuadronDev/portfolio-samples/tree/main/agent-routing-demo) — independent Python control-flow example with capability checks, exact-step approvals, bounded execution and eleven automated tests.
 - [**Intelligent CRM Dashboard**](https://github.com/GuadronDev/portfolio-samples/tree/main/crm-dashboard-demo) — interactive browser-based demo with synthetic leads, search, stage management and live metrics, built with HTML, CSS and JavaScript.
 - [**Programmatic Video Engine**](https://github.com/GuadronDev/portfolio-samples/tree/main/programmatic-video-demo) — independent motion graphics examples: Python/Pillow/FFmpeg and a rendered [HyperFrames + GSAP Full HD vertical study](https://github.com/GuadronDev/portfolio-samples/tree/main/programmatic-video-demo/hyperframes-v2).
+- [**Premium Design System**](https://github.com/GuadronDev/portfolio-samples/tree/main/premium-design-system) — independent interactive HTML/CSS/JavaScript interface study with brand-led semantic tokens, light/dark themes, accessible controls and responsive layouts.
 
 All examples use fictional data and exclude production code and client information.
 
